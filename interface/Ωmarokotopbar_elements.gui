@@ -1,4 +1,4 @@
-guiTypes = {
+guiTypes={
     ### TOPBAR FOR MUSICPLAYER
 	containerWindowType={
 		name="maingui_lower_topbar"
@@ -12,9 +12,9 @@ guiTypes = {
 		animation_time=200
 
 		background={
-			name ="background"
+			name="background"
 			quadTextureSprite="GFX_topbar_background_cutoff"
-			position={x= 0 y=0}
+			position={x=0 y=0}
 		}
 
 		buttonType={
@@ -49,16 +49,16 @@ guiTypes = {
 
 			buttonType={
 				name="music_pause_button"
-				quadTextureSprite ="GFX_music_pause_button"
-				position={x= 0 y=0}
+				quadTextureSprite="GFX_music_pause_button"
+				position={x=0 y=0}
 				clicksound=confirmation
 				oversound=no_sound
 			}
 
 			buttonType={
 				name="music_next_button"
-				quadTextureSprite ="GFX_music_next_button"
-				position={x= 28 y=0}
+				quadTextureSprite="GFX_music_next_button"
+				position={x=28 y=0}
 				pdx_tooltip="MUSICPLAYER_NEXT"
 				oversound=no_sound
 				clicksound=increment_click
@@ -66,8 +66,8 @@ guiTypes = {
 
 			buttonType={
 				name="musicplayer_button"
-				quadTextureSprite ="GFX_musicplayer_button"
-				position={x= 56 y=0}
+				quadTextureSprite="GFX_musicplayer_button"
+				position={x=56 y=0}
 				pdx_tooltip="MUSICPLAYER_OPEN_PLAYER"
 				clicksound=interface
 				oversound=no_sound
@@ -106,16 +106,16 @@ guiTypes = {
 			size={width=100% height=36}
 
 			background={
-				name ="background"
+				name="background"
 				quadTextureSprite="GFX_topbar_background"
-				position={x= 0 y=0}
+				position={x=0 y=0}
 			}
 		}
 
 		buttonType={
-			name ="topbar_04"
+			name="topbar_04"
 			quadTextureSprite="GFX_topbar_bar_04"
-			position={x= -170 y=11}
+			position={x=-170 y=11}
 			orientation=upper_right
 			oversound=no_sound
 		}
@@ -127,82 +127,82 @@ guiTypes = {
 		containerWindowType={
 			name="topbar_static"
 			position={x=65 y=0}
-			dropDownBoxType = {
-				name = "tb_operational_reserves_group"
-				size = { width = 140 height = 36 }
-				position = { x = 0 y = 0 }
+			dropDownBoxType={
+				name="tb_operational_reserves_group"
+				size={width=140 height=36}
+				position={x=0 y=0}
 
-				background = {
-					name = "background"
-					spriteType = "GFX_topbar_button_double_narrow_width_hover"
-					frame = 1
+				background={
+					name="background"
+					spriteType="GFX_topbar_button_double_narrow_width_hover"
+					frame=1
 				}
 
-				iconType = {
-					name = "icon"
-					spriteType = "GFX_resource_operational_reserves_top_bar"
-					position = { x = 63 y = 1 }
-					tooltip_mode_enabled = yes
-					alwaysTransparent = yes
+				iconType={
+					name="icon"
+					spriteType="GFX_resource_operational_reserves_top_bar"
+					position={x=63 y=1}
+					tooltip_mode_enabled=yes
+					alwaysTransparent=yes
 				}
 
-				iconType = {
-					name = "expand_arrow"
-					position = { x = 79 y = 10 }
-					spriteType = "GFX_direction_down"
-					scale = 0.7
-					alwaysTransparent = yes
+				iconType={
+					name="expand_arrow"
+					position={x=79 y=10}
+					spriteType="GFX_direction_down"
+					scale=0.7
+					alwaysTransparent=yes
 				}
 
-				iconType = {
-					name = "situation_progress_icon"
-					position = { x = 107 y = 26 }
-					spriteType = "GFX_vertical_arrow"
-					frame = 4
-					centerPosition = yes
-					alwaysTransparent = yes
+				iconType={
+					name="situation_progress_icon"
+					position={x=107 y=26}
+					spriteType="GFX_vertical_arrow"
+					frame=4
+					centerPosition=yes
+					alwaysTransparent=yes
 				}
 
-				instantTextBoxType = {
-					name = "amount"
-					font = "cg_16b"
-					position = { x = 0 y = 17 }
-					maxWidth = 140
-					maxHeight = 16
-					text = "0 / 0"
-					format = center
-					alwaysTransparent = yes
+				instantTextBoxType={
+					name="amount"
+					font="cg_16b"
+					position={x=0 y=17}
+					maxWidth=140
+					maxHeight=16
+					text="0 / 0"
+					format=center
+					alwaysTransparent=yes
 				}
 
-				expandedWindow = {
-					name = "expanded_window"
-					hide_position = { x = 20 y = -190 }
-					show_position = { x = 20 y = 36 }
-					size = { width = 100 height = 230 } # Dynamic in topbar_other_resource_groups.txt
-					show_animation_type = decelerated
-					hide_animation_type = accelerated
-					animation_time = 200
+				expandedWindow={
+					name="expanded_window"
+					hide_position={x=20 y=-190}
+					show_position={x=20 y=36}
+					size={width=100 height=230} # Dynamic in topbar_other_resource_groups.txt
+					show_animation_type=decelerated
+					hide_animation_type=accelerated
+					animation_time=200
 
-					background = {
-						name = "bg"
-						spriteType = "GFX_subwindow_tile_plain_solid"
+					background={
+						name="bg"
+						spriteType="GFX_subwindow_tile_plain_solid"
 					}
 
-					iconType = {
-						name = "bg_separator"
-						position = { x = 50 y = 175 }
-						quadTextureSprite = "GFX_subwindow_tile_plain_solid_separator"
-						alwaysTransparent = yes
+					iconType={
+						name="bg_separator"
+						position={x=50 y=175}
+						quadTextureSprite="GFX_subwindow_tile_plain_solid_separator"
+						alwaysTransparent=yes
 					}
 
-					gridBoxType = {
-						name = "resources"
-						format = "UPPER_LEFT"
-						position = { x = 3 y = 3 }
-						size = { width = 100% }
-						slotsize = { width = 100% height = 25 }
-						max_slots_horizontal = 1
-						resizeparent = yes
+					gridBoxType={
+						name="resources"
+						format="UPPER_LEFT"
+						position={x=3 y=3}
+						size={width=100%}
+						slotsize={width=100% height=25}
+						max_slots_horizontal=1
+						resizeparent=yes
 					}
 				}
 			}
@@ -974,27 +974,27 @@ guiTypes = {
 		####################
 		containerWindowType={
 			name="time_window"
-			position={x= -150 y=0}
+			position={x=-150 y=0}
 			size={width=200 height=200}
 			orientation=upper_right
 
-			buttonType ={
-				name ="pause_bg"
+			buttonType={
+				name="pause_bg"
 				spriteType="GFX_topbar_running"
-				position={x= -76 y=0}
+				position={x=-76 y=0}
 			}
 
-			buttonType ={
-				name ="pause_bg_stop"
+			buttonType={
+				name="pause_bg_stop"
 				spriteType="GFX_topbar_paused"
-				position={x= -76 y=0}
+				position={x=-76 y=0}
 				oversound=no_sound
 			}
 
-			iconType ={
-				name ="pause_glow"
+			iconType={
+				name="pause_glow"
 				spriteType="GFX_topbar_pause_glow"
-				position={x= -76 y=-23}
+				position={x=-76 y=-23}
 			}
 
 			containerWindowType={
@@ -1012,7 +1012,7 @@ guiTypes = {
 			buttonType={
 				name="decrease_speed"
 				quadTextureSprite="GFX_topbar_date_minus"
-				position={x= 125 y=7}
+				position={x=125 y=7}
 				clicksound=ui_speed_down_time_click
 				oversound=no_sound
 			}
@@ -1020,7 +1020,7 @@ guiTypes = {
 			buttonType={
 				name="increase_speed"
 				quadTextureSprite="GFX_topbar_date_plus"
-				position={x= 100 y=7}
+				position={x=100 y=7}
 				clicksound=ui_speed_up_time_click
 				oversound=no_sound
 			}
@@ -1028,7 +1028,7 @@ guiTypes = {
 			instantTextBoxType={
 				name="time"
 				font="cg_16b"
-				position={x= 12 y= 4}
+				position={x=12 y=4}
 				maxWidth=100
 				maxHeight=16
 				text="0000.00.00"
