@@ -265,7 +265,7 @@ guiTypes={
 
 			containerWindowType={
 				name="tb_food_group"
-				size={width=70 height=35}
+				size={width=70 height=36}
 				position={x=140 y=0}
 
 				background={
